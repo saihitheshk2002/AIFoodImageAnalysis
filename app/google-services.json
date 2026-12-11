@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657447472503",
+    "project_id": "aifoodimageanalysis",
+    "storage_bucket": "aifoodimageanalysis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657447472503:android:c1f70f3cedf99ac55c2572",
+        "android_client_info": {
+          "package_name": "app.hithesh.aifoodimageanalysis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4k4T9mdYy0lWXnwNZeFai6MHJAar2V-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
